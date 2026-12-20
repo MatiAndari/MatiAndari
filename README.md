@@ -1,11 +1,44 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.webp">
-  <img src="assets/portada-light.webp" alt="Matías Andari, desarrollador Full Stack. Webs, tiendas y sistemas con IA." width="100%">
-</picture>
+<div align="center">
 
-Soy cofundador de [**vm_webs**](https://vmwebs.online), un estudio digital de Buenos Aires. Diseño, programo y publico webs, tiendas online y sistemas a medida para negocios argentinos.
+# Matías Andari
 
-**[Ver vmwebs.online](https://vmwebs.online)** &nbsp;·&nbsp; **[Escribime por WhatsApp](https://wa.me/541178233953)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/vm_webs/)**
+**Desarrollador Full Stack · Cofundador de [vm_webs](https://vmwebs.online)**
+
+Diseño y desarrollo sitios web, tiendas online, sistemas y automatizaciones con IA<br>
+para negocios reales, desde la primera pantalla hasta el deploy en producción.
+
+<br>
+
+<img src="https://img.shields.io/badge/📍_Buenos_Aires,_Argentina-111827?style=for-the-badge" alt="Buenos Aires, Argentina">
+<img src="https://img.shields.io/badge/Disponible_para_proyectos-16a34a?style=for-the-badge" alt="Disponible para proyectos">
+<img src="https://img.shields.io/badge/+10_sitios_en_producción-c9a45c?style=for-the-badge" alt="Más de 10 sitios en producción">
+
+<img src="https://img.shields.io/badge/Full_Stack_·_Coderhouse-1f2937?style=for-the-badge" alt="Carrera Full Stack en Coderhouse">
+<img src="https://img.shields.io/badge/🍋_Mentoría_de_IA_·_Forja_Club-1f2937?style=for-the-badge" alt="Mentoría de IA en Forja Club">
+
+<br>
+
+**[🌐 vmwebs.online](https://vmwebs.online)** &nbsp;·&nbsp; **[💬 WhatsApp](https://wa.me/541178233953)** &nbsp;·&nbsp; **[📸 @vm_webs](https://www.instagram.com/vm_webs/)**
+
+</div>
+
+<br>
+
+## Qué hago
+
+| Servicio | Qué incluye |
+|:--|:--|
+| 🖥️&nbsp;**Sitios&nbsp;y&nbsp;landings** | Webs institucionales, catálogos y landings con animación, rápidas y pensadas para celular. |
+| 🧊&nbsp;**Experiencias&nbsp;3D** | Escenas interactivas con Three.js que muestran el producto o el servicio a medida que bajás. |
+| 🛒&nbsp;**E-commerce** | Carritos, catálogos sincronizados, cobros con Mercado Pago y pedidos directos por WhatsApp. |
+| ⚙️&nbsp;**Sistemas&nbsp;a&nbsp;medida** | Paneles de administración, CRMs, punto de venta, gestión de stock, ventas y finanzas. |
+| 📅&nbsp;**Turnos&nbsp;online** | Reservas desde la web y agenda para que el negocio vea su día completo. |
+| 🤖&nbsp;**Automatización** | Bots de Discord, Instagram y WhatsApp que atienden, registran y avisan sin intervención manual. |
+| 🧠&nbsp;**Inteligencia&nbsp;artificial** | Funciones con Claude y Gemini dentro del sistema: redactar, responder consultas y ordenar datos. |
+
+**Cómo trabajo:** me contás qué necesitás, te armo una demo sin costo, la ajustamos juntos y la publico con su dominio.
+
+<br>
 
 ## Trabajos publicados
 
@@ -64,6 +97,34 @@ Soy cofundador de [**vm_webs**](https://vmwebs.online), un estudio digital de Bu
       <h3><a href="https://gordis-burger.vercel.app">Gordis Burger</a></h3>
       Hamburguesería. Pedidos online con combos, carrito y Mercado Pago para retirar en el local.
       <br><br><sub>Next.js · React · Mercado Pago</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://legit-club.vercel.app"><img src="assets/legit-club.webp" alt="Catálogo de Legit Club"></a>
+      <h3><a href="https://legit-club.vercel.app">Legit Club</a></h3>
+      Ropa y zapatillas originales de Estados Unidos. Stock por talle y compra por WhatsApp.
+      <br><br><sub>HTML · JavaScript · GSAP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://devoto-nails-catalogo.vercel.app"><img src="assets/devoto-nails.webp" alt="Catálogo de servicios de Devoto Nails"></a>
+      <h3><a href="https://devoto-nails-catalogo.vercel.app">Devoto Nails</a></h3>
+      Estudio de uñas y bienestar en Villa Devoto. Catálogo de servicios con reserva de turno.
+      <br><br><sub>HTML · CSS · JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://el-ferroviario-carta.vercel.app"><img src="assets/el-ferroviario.webp" alt="Carta digital de El Ferroviario"></a>
+      <h3><a href="https://el-ferroviario-carta.vercel.app">El Ferroviario</a></h3>
+      Parrilla. Carta digital por QR que se recorre como un viaje en tren, estación por estación.
+      <br><br><sub>HTML · CSS · JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vmwebs.online"><img src="assets/vm-webs.webp" alt="Web de la agencia vm_webs"></a>
+      <h3><a href="https://vmwebs.online">vm_webs</a></h3>
+      La web de nuestra agencia, con demos de los sistemas, servicios y contacto directo.
+      <br><br><sub>Next.js · React</sub>
     </td>
   </tr>
 </table>
